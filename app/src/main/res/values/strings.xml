@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">方块生存</string>
+    <string name="game_title">方块生存</string>
+    <string name="game_subtitle">在 15 天内砍树、挖矿、击败 Boss</string>
+    <string name="label_player_name">角色名字</string>
+    <string name="hint_player_name">请输入你的名字</string>
+    <string name="label_gender">选择性别</string>
+    <string name="error_name_empty">请输入角色名字</string>
+    <string name="action_start_game">开始冒险</string>
+    <string name="welcome_player">欢迎，%1$s！</string>
+    <string name="player_info">性别：%1$s</string>
+    <string name="game_coming_soon">3D 游戏世界开发中…</string>
+    <string name="action_back_to_start">返回</string>
+    <string name="control_hint">左侧摇杆移动 · 右侧滑动视角 · 跳跃</string>
+    <string name="action_rotate_left">◀</string>
+    <string name="action_rotate_right">▶</string>
+    <string name="action_jump">跳跃</string>
+    <string name="label_health">生命 %1$d / %2$d</string>
+</resources>
